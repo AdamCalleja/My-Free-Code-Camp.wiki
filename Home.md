@@ -4,5 +4,5 @@ This wiki will contain the notes I make as I progress through the Free Code Camp
 
 ## Certifications
 
-* [Scientific Computing with Python](https://github.com/AdamCalleja/My-Free-Code-Camp/wiki/Scientific-Computing-with-Python)
+[Scientific Computing with Python](https://github.com/AdamCalleja/My-Free-Code-Camp/wiki/Scientific-Computing-with-Python)
 
