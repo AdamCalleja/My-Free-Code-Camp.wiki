@@ -9,3 +9,5 @@ This is a homepage for my notes on the _Python for Everybody_ course on Free Cod
 [Introduction: Why Program?](https://github.com/AdamCalleja/My-Free-Code-Camp/wiki/Introduction:-Why-Program%3F)
 
 [Introduction: Hardware Architecture](https://github.com/AdamCalleja/My-Free-Code-Camp/wiki/Introduction:-Hardware-Architecture)
+
+[Introduction: Python as a Language](https://github.com/AdamCalleja/My-Free-Code-Camp/wiki/Introduction:-Python-as-a-Language)
